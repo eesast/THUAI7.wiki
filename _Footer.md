@@ -1,5 +1,6 @@
 ## 清华大学人工智能挑战赛电子系赛道历届赛事
 
++ [THUAI7：清华大学第七届人工智能挑战赛电子系赛道（队式二十五）【星际指挥官：AI 前线】](https://github.com/eesast/THUAI7/wiki)  
 + [THUAI6：清华大学第六届人工智能挑战赛电子系赛道（队式二十四）【深度“学习”——毕业吧，少女！】](https://github.com/eesast/THUAI6/wiki)  
 + [THUAI5：清华大学第五届人工智能挑战赛电子系赛道（队式二十三）【机算挑魁】](https://github.com/eesast/THUAI5/wiki)  
 + [THUAI4：清华大学第四届人工智能挑战赛电子系赛道（队式二十二）【清彩无限】](https://github.com/eesast/THUAI4/wiki)  
